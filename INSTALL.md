@@ -8,12 +8,12 @@
 
 ```json
 "dependencies": {
-  "dsh-remember-agents": "file:<WORKSPACE>/dsh-remember-agents"
+  "@bmgn/dsh-remember-agents": "file:<WORKSPACE>/dsh-remember-agents"
 },
 "dsh": {
   "profile": {
     "bundles": [
-      "dsh-remember-agents"
+      "@bmgn/dsh-remember-agents"
     ]
   }
 }
@@ -37,7 +37,7 @@ cd <DSH_HOME>\profiles\desktop
 
 ```powershell
 Copy-Item '<WORKSPACE>\dsh-remember-agents\host\index.js' `
-  '<DSH_HOME>\profiles\desktop\node_modules\dsh-remember-agents\host\index.js' -Force
+  '<DSH_HOME>\profiles\desktop\node_modules\@bmgn\dsh-remember-agents\host\index.js' -Force
 ```
 
 ## 4. 验证
