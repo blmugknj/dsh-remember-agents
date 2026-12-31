@@ -1,4 +1,4 @@
-# dsh-remember-agents
+# @bmgn/dsh-remember-agents
 
 让模型在每一步都能看到当前仍活着的子智能体与运行中的后台任务，并向模型提供可选的上下文成本提示与只读工具保护。
 
