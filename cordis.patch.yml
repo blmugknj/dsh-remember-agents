@@ -10,7 +10,7 @@
 # 该 prompt section 自动消失）。
 - insert:
     - id: dsh-remember-agents
-      name: dsh-remember-agents
+      name: @bmgn/dsh-remember-agents
       config:
         # 报「我拥有的、还在活着的子智能体」（running / idle 可续聊两组）
         subagents: true
